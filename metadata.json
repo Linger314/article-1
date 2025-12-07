@@ -1,0 +1,5 @@
+{
+  "name": "Linger Scholar",
+  "description": "An intelligent literature manager powered by Gemini. Organize PDFs, extract metadata automatically, and capture inspiration with the Linger methodology.",
+  "requestFramePermissions": []
+}
